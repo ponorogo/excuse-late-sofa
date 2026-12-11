@@ -5,10 +5,12 @@ const line =
   "Sorry I'm late — I held the door for a man carrying a sofa, then somehow became the other end of the sofa.";
 
 // Validate: exactly one line, 1-120 characters, not whitespace-only.
+// Count code points, so the em dash counts as the single character it is.
+const charCount = [...line].length;
 const isValid =
   !/[\r\n]/.test(line) &&
-  line.length >= 1 &&
-  line.length <= 120 &&
+  charCount >= 1 &&
+  charCount <= 120 &&
   line.trim().length > 0;
 
 if (!isValid) {
