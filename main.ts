@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const line =
-  "Sorry I'm late — I held the door for a man carrying a sofa, then somehow became the other end of the sofa.";
+  "Sorry I'm late — a toddler on the bus handed me her toy phone; I 'uh-huh'd Elmo for 20 minutes while she supervised.";
 
 // Validate: exactly one line, 1-120 characters, not whitespace-only.
 // Count code points, so the em dash counts as the single character it is.

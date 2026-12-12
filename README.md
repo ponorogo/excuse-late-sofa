@@ -1,4 +1,4 @@
-# Excuse Late Sofa
+# Excuse Late Toy Phone
 
 [![make.fun bounty](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010)
 [![make.fun rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010/ponorogo/excuse-late-sofa/rank.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010/leaderboard)
@@ -6,9 +6,9 @@
 
 Entry for the make.fun bounty "The Funniest One-Line Excuse for Being Late".
 
-This small program writes a single one-line excuse for being late, at most 120 characters long, to `entry.txt` in the output directory:
+This small program writes a single one-line excuse for being late — involving a toddler, a toy phone, and a supervised 20-minute imaginary call with Elmo — at most 120 characters long, to `entry.txt` in the output directory:
 
-> Sorry I'm late — I held the door for a man carrying a sofa, then somehow became the other end of the sofa.
+> Sorry I'm late — a toddler on the bus handed me her toy phone; I 'uh-huh'd Elmo for 20 minutes while she supervised.
 
 ## How to run
 
